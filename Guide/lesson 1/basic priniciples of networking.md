@@ -36,7 +36,16 @@ Now shall we talk about topologies?
 The **bus topolgy**: all devices are connected to a single central cable called a bus. 
 ![2199,258 520x449](https://github.com/user-attachments/assets/f0bb4458-ec70-4ac3-be97-2b07177a6704)
 
-The **star topology**: all devices are connected to a central node called "hub"
+The **star topology**: all devices are connected to a central node called "hub".
 
 <img width="381" height="470" alt="2230,179 10x12" src="https://github.com/user-attachments/assets/cf3dc5aa-2c36-40a9-b2a7-a518d06dd095" />
 
+The **ring topology**: Each device (node) is connected to exactly two other devices, forming a closed loop that resembles a ring or circle.
+
+![ring topology](https://github.com/user-attachments/assets/d019a05c-0b6c-477c-829e-9360102efc65)
+
+The **tree topology**: Type of network topology that combines characteristics of star and bus topologies. It is hierarchical in nature, resembling a tree structure: there is a root node (often a central hub, switch, or mainframe), from which branches of nodes extend in levels, creating a parent–child relationship among devices.
+
+![2200,195 612x613](https://github.com/user-attachments/assets/3d254fc6-814a-4bea-acee-6ab3960f8201)
+
+The **hybrid topology**: Combines two or more different topologies.
